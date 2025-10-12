@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  cv:
+    build: .
+    container_name: cv-container
+    ports:
+      - "8005:80"
+    restart: unless-stopped
